@@ -1,0 +1,51 @@
+*{
+    margin: 0;
+    padding: 10pt;
+    box-sizing: border-box;
+    text-decoration: none;
+    border: none;
+    outline: none;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+html{
+    font-size: 20pt;
+}
+
+body{
+    width: 100%;
+    height: 100vh;
+    overflow-x: hidden;
+    background-color: black;
+    color: antiquewhite;
+}
+header{
+    margin-top: 20pt;
+    position:relative;
+    top: 10pt;
+    left: auto;
+    right: auto;
+    width: 100%;
+    padding: 1rem 9%;
+    background-color: transparent;
+    filter: drop-shadow(10px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+}
+
+nav a{
+    font-size: 20pt;
+    color: antiquewhite;
+    margin-left: 4rem;
+    font-weight: 500;
+    transition: 0.3s ease;
+    border-bottom: 3px solid transparent;
+}
+
+nav a:hover,
+nav a.active{
+    color: deeppink;
+    box-shadow: color(pink);
+}
